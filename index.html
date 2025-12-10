@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Junior Games | Conserto de Videogames em Diadema e ABC</title>
+
+  <!-- SEO básico -->
+  <meta name="description" content="Conserto profissional de PlayStation, Xbox e Nintendo em Diadema. Reparo HDMI, limpeza, pasta térmica, controles, superaquecimento e muito mais. Atendimento rápido e confiável." />
+  <meta name="author" content="Junior Games" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- SEO Local -->
+  <meta name="geo.region" content="BR-SP">
+  <meta name="geo.placename" content="Diadema">
+  <meta name="geo.position" content="-23.6771;-46.6097">
+  <meta name="ICBM" content="-23.6771, -46.6097">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Junior Games - Conserto de Videogames em Diadema" />
+  <meta property="og:description" content="Seu console novo de novo! Manutenção especializada de PlayStation, Xbox e Nintendo em Diadema e ABC." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta property="og:url" content="https://juniorgames.com.br" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Junior Games - Conserto de Videogames em Diadema" />
+  <meta name="twitter:description" content="Assistência técnica especializada em consoles PlayStation, Xbox e Nintendo." />
+  <meta name="twitter:image" content="/og-image.jpg" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <!-- Performance: Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/index.css" />
+  <link rel="preload" href="/index.css" as="style">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              blue: "#1a56db",
+              red: "#dc2626",
+              green: "#16a34a",
+              dark: "#0f172a",
+              darker: "#020617"
+            }
+          },
+          animation: {
+            "pulse-slow": "pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite"
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Importmap (React 19) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "react/": "https://aistudiocdn.com/react@^19.2.0/",
+      "react": "https://aistudiocdn.com/react@^19.2.0",
+      "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+      "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+    }
+  }
+  </script>
+
+  <!-- Preload React bundle -->
+  <link rel="modulepreload" href="/index.tsx">
+</head>
+
+<body class="bg-brand-darker text-white scroll-smooth">
+  <div id="root"></div>
+
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("/service-worker.js");
+  }
+  </script>
+
+</html>
